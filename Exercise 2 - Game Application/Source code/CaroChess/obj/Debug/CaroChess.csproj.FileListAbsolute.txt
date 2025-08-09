@@ -1,0 +1,27 @@
+E:\New folder\Shin-C++\CaroChess\CaroChess\bin\Debug\CaroChess.exe
+E:\New folder\Shin-C++\CaroChess\CaroChess\bin\Debug\CaroChess.pdb
+E:\New folder\Shin-C++\CaroChess\CaroChess\obj\Debug\CaroChess.csprojAssemblyReference.cache
+E:\New folder\Shin-C++\CaroChess\CaroChess\obj\Debug\CaroChess.Form1.resources
+E:\New folder\Shin-C++\CaroChess\CaroChess\obj\Debug\CaroChess.Properties.Resources.resources
+E:\New folder\Shin-C++\CaroChess\CaroChess\obj\Debug\CaroChess.csproj.GenerateResource.cache
+E:\New folder\Shin-C++\CaroChess\CaroChess\obj\Debug\CaroChess.csproj.CoreCompileInputs.cache
+E:\New folder\Shin-C++\CaroChess\CaroChess\obj\Debug\CaroChess.exe
+E:\New folder\Shin-C++\CaroChess\CaroChess\obj\Debug\CaroChess.pdb
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\bin\Debug\CaroChess.exe
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\bin\Debug\CaroChess.pdb
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\obj\Debug\CaroChess.csproj.AssemblyReference.cache
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\obj\Debug\CaroChess.Form1.resources
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\obj\Debug\CaroChess.Properties.Resources.resources
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\obj\Debug\CaroChess.csproj.GenerateResource.cache
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\obj\Debug\CaroChess.csproj.CoreCompileInputs.cache
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\obj\Debug\CaroChess.exe
+D:\Window Programing\CaroChess-20220326T003738Z-001\CaroChess\CaroChess\obj\Debug\CaroChess.pdb
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\bin\Debug\CaroChess.exe
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\bin\Debug\CaroChess.pdb
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\obj\Debug\CaroChess.csproj.AssemblyReference.cache
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\obj\Debug\CaroChess.Form1.resources
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\obj\Debug\CaroChess.Properties.Resources.resources
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\obj\Debug\CaroChess.csproj.GenerateResource.cache
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\obj\Debug\CaroChess.csproj.CoreCompileInputs.cache
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\obj\Debug\CaroChess.exe
+D:\Window Programing\Midterm\Exercise 2 - Game Application\CaroChess\CaroChess\obj\Debug\CaroChess.pdb
